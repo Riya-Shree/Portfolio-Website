@@ -3,7 +3,7 @@
 This is my personal portfolio website showcasing my projects, skills, and experience as a Software Engineer.
 
 ## 🚀 Live Demo
-[View Portfolio]: (https://riya-shree-portfolio.netlify.app/)  
+[View Portfolio](https://riya-shree-portfolio.netlify.app/)  
 
 ## 🛠️ Tech Stack
 - React.js
